@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash Kanjariya - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', serif;
+            line-height: 1.6;
+            color: #000;
+            background-color: #fff;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 20px;
+        }
+
+        .name {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .contact-info a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            border-bottom: 1px solid #000;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+        }
+
+        .education-item, .experience-item, .project-item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 5px;
+            flex-wrap: wrap;
+        }
+
+        .institution, .company, .project-title {
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .degree, .position {
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        .date {
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .location {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .details {
+            margin-left: 0;
+        }
+
+        .details ul {
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+
+        .details li {
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+
+        .tech-stack {
+            font-style: italic;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .achievements-list {
+            margin-left: 20px;
+        }
+
+        .achievements-list li {
+            margin-bottom: 5px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .skill-category {
+            font-weight: bold;
+        }
+
+        .skill-items {
+            text-align: justify;
+        }
+
+        .extracurricular {
+            margin-bottom: 10px;
+        }
+
+        .role {
+            font-weight: bold;
+        }
+
+        .role-description {
+            margin-left: 20px;
+            margin-top: 5px;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 15px;
+            }
+
+            .name {
+                font-size: 24px;
+            }
+
+            .contact-info {
+                font-size: 12px;
+            }
+
+            .item-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .date {
+                margin-top: 5px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .section-title {
+                font-size: 16px;
+            }
+
+            .institution, .company, .project-title {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 15px 10px;
+            }
+
+            .name {
+                font-size: 20px;
+            }
+
+            .contact-info {
+                font-size: 11px;
+                word-break: break-all;
+            }
+
+            .section-title {
+                font-size: 15px;
+            }
+        }
+
+        @media print {
+            body {
+                max-width: none;
+                margin: 0;
+                padding: 20px;
+                font-size: 12px;
+            }
+
+            .name {
+                font-size: 20px;
+            }
+
+            .section-title {
+                font-size: 14px;
+            }
+
+            .contact-info a {
+                color: #000 !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="name">Yash Kanjariya</div>
+        <div class="contact-info">
+            +91 8850233145 | <a href="mailto:yashkanjariyaa@gmail.com">yashkanjariyaa@gmail.com</a> | <a href="https://www.linkedin.com/in/yashkanjariyaa69/" target="_blank">https://www.linkedin.com/in/yashkanjariyaa69/</a><br>
+            <a href="https://github.com/yashkanjariyaa" target="_blank">https://github.com/yashkanjariyaa</a> | Mumbai, India
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+        <div class="education-item">
+            <div class="item-header">
+                <div>
+                    <div class="institution">Dwarkadas J Sanghvi College of Engineering</div>
+                    <div class="location">Mumbai, India</div>
+                    <div class="degree">B Tech Computer Science and Engineering (Data Science)</div>
+                </div>
+                <div class="date">2022-2026</div>
+            </div>
+            <div class="details">
+                <strong>CGPA: 8.65/10</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Experience</div>
+        <div class="experience-item">
+            <div class="item-header">
+                <div>
+                    <div class="company">Drilldown - Full Stack Developer Intern (On-Site)</div>
+                </div>
+                <div class="date">Jan 2025 - Present</div>
+            </div>
+            <div class="details">
+                <p>Built and delivered AI-integrated tools and micro solutions for the HoReCa industry, now actively used in restaurant and business operations. Developed AI agents, marketplace applications, and HR tools that streamlined workflows and decision-making.</p>
+                <ul>
+                    <li>Designed and launched a website with a Digital Menu System to support a cafe launch and food-tasting event, driving customer engagement and operational efficiency.</li>
+                    <li>Developed HR tools and Modules for employee management, peer-to-peer analysis, attendance systems, onboarding process, etc.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Achievements</div>
+        <div class="achievements-list">
+            <ul>
+                <li>Selected as Graduate Engineer Trainee @UBS India 2026</li>
+                <li>AIR 1 AAS CanSat Competition 2025</li>
+                <li>SIH2024 Grand Finalist PS-1735 @ISRO</li>
+                <li>1st Runner-Up in DataHack 3.0</li>
+                <li>Second Runner-Up at Code Bounty DSA competition</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Projects</div>
+        
+        <div class="project-item">
+            <div class="item-header">
+                <div class="project-title">Financial Auditing AI</div>
+                <div class="date">February 2025</div>
+            </div>
+            <div class="tech-stack">Vite, ReactJS, TailwindCSS, Flask, BigQuery, Firebase, GCP Cloud Run</div>
+            <div class="details">
+                <ul>
+                    <li>Designed an OpenAI-inspired chat interface with sidebar session management, chat history, and dynamic rendering of CSVs, SQL queries, code, and interactive tables, delivering a polished and intuitive UX.</li>
+                    <li>Built an RAG AI Agent using LangChain and Flask, that automates auditing by retrieving relevant financial data and generating insights through reasoning. Integrated BigQuery as primary database and PineconeDB as contextual vector database. Deployed the web application using GCP Cloud Run and Firebase.</li>
+                    <li>Implemented intelligent column retrieval, reducing token usage by ~87% and improving response speed by 2–3× compared to processing all 150+ columns per query.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="project-item">
+            <div class="item-header">
+                <div class="project-title">TableTales - Private Dining Marketplace</div>
+                <div class="date">January 2025</div>
+            </div>
+            <div class="tech-stack">Vite, ReactJS, TailwindCSS, NodeJS, Express, Firestore, RazorPay, Google Analytics</div>
+            <div class="details">
+                <ul>
+                    <li>Engineered a complete Marketplace with multi-role UIs, featuring search/filter flows, onboarding journeys, explore pages with carousels & cards, and integrated Google Analytics for engagement tracking.</li>
+                    <li>Optimized client-side performance with dynamic dashboards, suggestion system, responsive layouts, and smooth cross-device experiences while ensuring scalability for growing event bookings.</li>
+                    <li>Built the platform using NodeJS, Express, Firestore, and RazorPay for Payment integration, implementing role-based access for super admins, admins, managers, and artists with tailored dashboards and forms.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Skills</div>
+        <div class="skills-grid">
+            <div class="skill-category">Programming Languages:</div>
+            <div class="skill-items">C++, JavaScript, Python, SQL, Java</div>
+            
+            <div class="skill-category">Frameworks & Libraries:</div>
+            <div class="skill-items">NextJS, Vite, ReactJS, NodeJS, Express, Flask, PyTorch, TailwindCSS</div>
+            
+            <div class="skill-category">Database & Cloud:</div>
+            <div class="skill-items">MongoDB, BigQuery, PineconeDB, GCP Cloud Run, Firebase</div>
+            
+            <div class="skill-category">Tools:</div>
+            <div class="skill-items">Git, Docker, Tableau</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Extra Curriculum</div>
+        <div class="extracurricular">
+            <div class="role">DJS Arya | Software Head</div>
+            <div class="date" style="font-weight: normal; margin-top: 5px;">(June 2024 - Present)</div>
+            <div class="role-description">
+                Led a 10-member team in the international AAS CanSat Competition (NASA) and InSpace CanSat Competition (ISRO), securing All India Rank 1 in AAS CanSat.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
